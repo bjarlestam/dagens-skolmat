@@ -1,7 +1,7 @@
 {
   "kunskapsskolan-taby": {
     "source": "https://docs.google.com/document/d/1CtM2hp0F8hBbV-ZN-3hYWjwvsnFpxGUThdV34hanhFI/edit",
-    "updated": "2026-11-27T13:56:46.412160+01:00",
+    "updated": "2026-11-30T07:06:44.104476+01:00",
     "days": [
       {
         "date": "2026-06-01",
@@ -177,7 +177,7 @@
       },
       {
         "date": "2026-10-20",
-        "dish": "Kyckling”coconut style” med curry,chili,ingefära, limeblad. Serveras med basmatiris"
+        "dish": "Kyckling”coconut style” med curry,chiliingefära, limeblad. Serveras med basmatiris"
       },
       {
         "date": "2026-10-21",
@@ -245,7 +245,39 @@
       },
       {
         "date": "2026-11-20",
-        "dish": "Kycklingtaco i tortilla bröd med mild avocadocremå"
+        "dish": "Kycklingtaco i tortilla bröd med mild avocadocreméå"
+      },
+      {
+        "date": "2026-11-23",
+        "dish": "Korvstroganoff med ris"
+      },
+      {
+        "date": "2026-11-24",
+        "dish": "Nasi goreng med vitlökssås"
+      },
+      {
+        "date": "2026-11-25",
+        "dish": "Cowboysoppa och äpple"
+      },
+      {
+        "date": "2026-11-30",
+        "dish": "Kycklinggryta med parmesan, grädde och timjan .Bulgur"
+      },
+      {
+        "date": "2026-12-01",
+        "dish": "Panerad fisk med skagenröra. Kokt potatis"
+      },
+      {
+        "date": "2026-12-02",
+        "dish": "Pasta med tärnad fläskkarre, champinjoner, soltorkad tomat"
+      },
+      {
+        "date": "2026-12-03",
+        "dish": "Ostgratinerad falukorvsgratäng med senap och sambal. Kokt potatis"
+      },
+      {
+        "date": "2026-12-04",
+        "dish": "Kökets biff Lindström med skysås och ugnspotatis"
       }
     ]
   },

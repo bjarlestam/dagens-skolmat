@@ -227,7 +227,7 @@ def parse_mashie_menu(html: str) -> list[dict]:
 
 
 GOOGLE_DOC_ID_RE = re.compile(r"docs\.google\.com/document/d/([\w-]+)")
-WEEK_RE = re.compile(r"\bmatsedel\s+v\.?\s*(\d{1,2})\b", re.IGNORECASE)
+WEEK_RE = re.compile(r"\b(?:skol)?matsedel\s+v\.?\s*(\d{1,2})\b", re.IGNORECASE)
 DAY_RE = re.compile(
     r"^(m[åa]ndag|tisdag|onsdag|torsdag|fredag)\s+(\d{1,2})\s*/\s*(\d{1,2})(?!\d)",
     re.IGNORECASE,
