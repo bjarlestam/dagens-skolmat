@@ -1,7 +1,7 @@
 {
   "kunskapsskolan-taby": {
     "source": "https://docs.google.com/document/d/1CtM2hp0F8hBbV-ZN-3hYWjwvsnFpxGUThdV34hanhFI/edit",
-    "updated": "2026-11-30T07:06:44.104476+01:00",
+    "updated": "2026-11-30T15:12:41.570174+01:00",
     "days": [
       {
         "date": "2026-06-01",
@@ -177,7 +177,7 @@
       },
       {
         "date": "2026-10-20",
-        "dish": "Kyckling”coconut style” med curry,chiliingefära, limeblad. Serveras med basmatiris"
+        "dish": "Kyckling”coconut style” med curry,chili,ingefära, limeblad. Serveras med basmatiris"
       },
       {
         "date": "2026-10-21",
@@ -245,7 +245,7 @@
       },
       {
         "date": "2026-11-20",
-        "dish": "Kycklingtaco i tortilla bröd med mild avocadocreméå"
+        "dish": "Kycklingtaco i tortilla bröd med mild avocadocremå"
       },
       {
         "date": "2026-11-23",
@@ -283,31 +283,11 @@
   },
   "olympia": {
     "source": "https://mpi.mashie.matildaplatform.com/public/app/Vallentuna%20kommun/b22e74ea",
-    "updated": "2026-11-27T13:56:46.985373+01:00",
+    "updated": "2026-11-30T15:12:42.490663+01:00",
     "days": [
       {
-        "date": "2026-11-23",
-        "dish": "Korv stroganoff, ris"
-      },
-      {
-        "date": "2026-11-24",
-        "dish": "Green nuggets med klyftpotatis och mangochutneysås G"
-      },
-      {
-        "date": "2026-11-25",
-        "dish": "Sej med senapssås och kokt potatis G"
-      },
-      {
-        "date": "2026-11-26",
-        "dish": "Biffgryta med pasta G"
-      },
-      {
-        "date": "2026-11-27",
-        "dish": "Risgrynsgröt, mjukt bröd, skinka, frukt"
-      },
-      {
-        "date": "2026-11-27",
-        "dish": "Risgrynsgröt, mjukt bröd, skinka, frukt"
+        "date": "2026-11-30",
+        "dish": "Risgrynsgröt, mjukt bröd, julskinka, pepparkaka, frukt"
       },
       {
         "date": "2026-11-30",
