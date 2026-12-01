@@ -1,7 +1,7 @@
 {
   "kunskapsskolan-taby": {
     "source": "https://docs.google.com/document/d/1CtM2hp0F8hBbV-ZN-3hYWjwvsnFpxGUThdV34hanhFI/edit",
-    "updated": "2026-11-30T15:12:41.570174+01:00",
+    "updated": "2026-12-01T22:49:16.888174+01:00",
     "days": [
       {
         "date": "2026-06-01",
@@ -283,15 +283,15 @@
   },
   "olympia": {
     "source": "https://mpi.mashie.matildaplatform.com/public/app/Vallentuna%20kommun/b22e74ea",
-    "updated": "2026-11-30T15:12:42.490663+01:00",
+    "updated": "2026-12-01T22:49:17.792239+01:00",
     "days": [
       {
         "date": "2026-11-30",
         "dish": "Risgrynsgröt, mjukt bröd, julskinka, pepparkaka, frukt"
       },
       {
-        "date": "2026-11-30",
-        "dish": "Risgrynsgröt, mjukt bröd, julskinka, pepparkaka, frukt"
+        "date": "2026-12-01",
+        "dish": "Kyckling i curry serveras med ris G"
       },
       {
         "date": "2026-12-01",
@@ -308,6 +308,26 @@
       {
         "date": "2026-12-04",
         "dish": "Pulled pork (fläskkött) med tillbehör"
+      },
+      {
+        "date": "2026-12-07",
+        "dish": "Ugnsstekt falukorv, potatismos"
+      },
+      {
+        "date": "2026-12-08",
+        "dish": "Kikärtsgryta med äpple och curry med ris G"
+      },
+      {
+        "date": "2026-12-09",
+        "dish": "Tomatsoppa med pasta G"
+      },
+      {
+        "date": "2026-12-10",
+        "dish": "Ugnsgrillad fläskkarre, potatisgratäng, varma grönsaker"
+      },
+      {
+        "date": "2026-12-11",
+        "dish": "Chicken nuggets, ris, sötsur sås"
       }
     ]
   }
