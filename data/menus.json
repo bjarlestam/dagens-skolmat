@@ -1,7 +1,7 @@
 {
   "kunskapsskolan-taby": {
     "source": "https://docs.google.com/document/d/1CtM2hp0F8hBbV-ZN-3hYWjwvsnFpxGUThdV34hanhFI/edit",
-    "updated": "2026-12-01T22:49:16.888174+01:00",
+    "updated": "2026-12-03T03:54:41.729815+01:00",
     "days": [
       {
         "date": "2026-06-01",
@@ -283,7 +283,7 @@
   },
   "olympia": {
     "source": "https://mpi.mashie.matildaplatform.com/public/app/Vallentuna%20kommun/b22e74ea",
-    "updated": "2026-12-01T22:49:17.792239+01:00",
+    "updated": "2026-12-03T03:54:42.634892+01:00",
     "days": [
       {
         "date": "2026-11-30",
@@ -294,12 +294,12 @@
         "dish": "Kyckling i curry serveras med ris G"
       },
       {
-        "date": "2026-12-01",
-        "dish": "Kyckling i curry serveras med ris G"
-      },
-      {
         "date": "2026-12-02",
         "dish": "Cowboysoppa G"
+      },
+      {
+        "date": "2026-12-03",
+        "dish": "Fisk Björkeby, kokt potatis, örtagårdssås"
       },
       {
         "date": "2026-12-03",
