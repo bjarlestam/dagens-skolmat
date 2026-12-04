@@ -1,28 +1,8 @@
 {
   "kunskapsskolan-taby": {
     "source": "https://docs.google.com/document/d/1CtM2hp0F8hBbV-ZN-3hYWjwvsnFpxGUThdV34hanhFI/edit",
-    "updated": "2026-12-03T03:54:41.729815+01:00",
+    "updated": "2026-12-04T05:41:50.744831+01:00",
     "days": [
-      {
-        "date": "2026-06-01",
-        "dish": "Kyckling i tomat-och basilikasås"
-      },
-      {
-        "date": "2026-06-02",
-        "dish": "Chicken nuggets med sötsursås och ris"
-      },
-      {
-        "date": "2026-06-03",
-        "dish": "Köttbullar med gräddsås, koktpotatis och lingonsylt"
-      },
-      {
-        "date": "2026-06-04",
-        "dish": "Stroganoff på strimlad fläskbog med ris"
-      },
-      {
-        "date": "2026-06-05",
-        "dish": "Potatis-och köttfärsgratäng"
-      },
       {
         "date": "2026-08-17",
         "dish": "Mexicansk chili med smaksatt ris och nachips"
@@ -283,7 +263,7 @@
   },
   "olympia": {
     "source": "https://mpi.mashie.matildaplatform.com/public/app/Vallentuna%20kommun/b22e74ea",
-    "updated": "2026-12-03T03:54:42.634892+01:00",
+    "updated": "2026-12-04T05:41:51.882471+01:00",
     "days": [
       {
         "date": "2026-11-30",
@@ -302,8 +282,8 @@
         "dish": "Fisk Björkeby, kokt potatis, örtagårdssås"
       },
       {
-        "date": "2026-12-03",
-        "dish": "Fisk Björkeby, kokt potatis, örtagårdssås"
+        "date": "2026-12-04",
+        "dish": "Pulled pork (fläskkött) med tillbehör"
       },
       {
         "date": "2026-12-04",
