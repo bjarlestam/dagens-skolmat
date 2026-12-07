@@ -1,7 +1,7 @@
 {
   "kunskapsskolan-taby": {
     "source": "https://docs.google.com/document/d/1CtM2hp0F8hBbV-ZN-3hYWjwvsnFpxGUThdV34hanhFI/edit",
-    "updated": "2026-12-04T18:15:21.065518+01:00",
+    "updated": "2026-12-07T14:59:30.120888+01:00",
     "days": [
       {
         "date": "2026-08-17",
@@ -258,36 +258,32 @@
       {
         "date": "2026-12-04",
         "dish": "Kökets biff Lindström med skysås och ugnspotatis"
+      },
+      {
+        "date": "2026-12-07",
+        "dish": "Tandoorigryta med kokosmjölk serveras med basmatiris"
+      },
+      {
+        "date": "2026-12-08",
+        "dish": "Sprödbakad kyckling med ugnspotatis och curry-dipp"
+      },
+      {
+        "date": "2026-12-09",
+        "dish": "Pennepasta med strimlad falukorv, ajvar och grädde"
+      },
+      {
+        "date": "2026-12-10",
+        "dish": "Kycklingspett med potatisgratäng, vitlöks- och avocadocremé"
       }
     ]
   },
   "olympia": {
     "source": "https://mpi.mashie.matildaplatform.com/public/app/Vallentuna%20kommun/b22e74ea",
-    "updated": "2026-12-04T18:15:21.958391+01:00",
+    "updated": "2026-12-07T14:59:30.813157+01:00",
     "days": [
       {
-        "date": "2026-11-30",
-        "dish": "Risgrynsgröt, mjukt bröd, julskinka, pepparkaka, frukt"
-      },
-      {
-        "date": "2026-12-01",
-        "dish": "Kyckling i curry serveras med ris G"
-      },
-      {
-        "date": "2026-12-02",
-        "dish": "Cowboysoppa G"
-      },
-      {
-        "date": "2026-12-03",
-        "dish": "Fisk Björkeby, kokt potatis, örtagårdssås"
-      },
-      {
-        "date": "2026-12-04",
-        "dish": "Pulled pork (fläskkött) med tillbehör"
-      },
-      {
-        "date": "2026-12-04",
-        "dish": "Pulled pork (fläskkött) med tillbehör"
+        "date": "2026-12-07",
+        "dish": "Ugnsstekt falukorv, potatismos"
       },
       {
         "date": "2026-12-07",
@@ -308,6 +304,26 @@
       {
         "date": "2026-12-11",
         "dish": "Chicken nuggets, ris, sötsur sås"
+      },
+      {
+        "date": "2026-12-14",
+        "dish": "Chili con carne, ris"
+      },
+      {
+        "date": "2026-12-15",
+        "dish": "Litet julbord m bl a småvarmt, sill, potatis"
+      },
+      {
+        "date": "2026-12-16",
+        "dish": "Pastasallad med kyckling, dressing"
+      },
+      {
+        "date": "2026-12-17",
+        "dish": "Vinterbuffé - Husets rätter"
+      },
+      {
+        "date": "2026-12-18",
+        "dish": "Vinterbuffé - Husets rätter"
       }
     ]
   }
