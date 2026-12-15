@@ -1,7 +1,7 @@
 {
   "kunskapsskolan-taby": {
     "source": "https://docs.google.com/document/d/1CtM2hp0F8hBbV-ZN-3hYWjwvsnFpxGUThdV34hanhFI/edit",
-    "updated": "2026-12-14T20:53:16.035607+01:00",
+    "updated": "2026-12-16T00:38:22.372117+01:00",
     "days": [
       {
         "date": "2026-08-17",
@@ -279,12 +279,8 @@
   },
   "olympia": {
     "source": "https://mpi.mashie.matildaplatform.com/public/app/Vallentuna%20kommun/b22e74ea",
-    "updated": "2026-12-14T20:53:16.609502+01:00",
+    "updated": "2026-12-16T00:38:23.241372+01:00",
     "days": [
-      {
-        "date": "2026-12-14",
-        "dish": "Chili con carne, ris"
-      },
       {
         "date": "2026-12-14",
         "dish": "Chili con carne, ris"
@@ -292,6 +288,10 @@
       {
         "date": "2026-12-15",
         "dish": "Litet julbord m bl a småvarmt, sill, potatis"
+      },
+      {
+        "date": "2026-12-16",
+        "dish": "Pastasallad med kyckling, dressing"
       },
       {
         "date": "2026-12-16",
